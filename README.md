@@ -114,8 +114,6 @@ Then open http://localhost:3000 in the browser.
 
 ## Summary of the work process
 
-## Summary of the work process
-
 First, I installed Node.js and Express and created a basic server on port 3000.
 Then I added the `express.urlencoded` middleware and created two routes:
 `GET /` with an HTML form for weight and height, and `POST /calculate-bmi`
